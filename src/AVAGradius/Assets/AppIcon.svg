@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- AVAGradius's icon: a side-scrolling run through a rocky cavern, a small round-nosed pod ship firing a long
+       laser at an orange power capsule, with a volcano glowing on the cave floor, in our own colours and shapes.
+       The source of AppIcon.ico, AppIcon.png and AppIcon.icns: run make-icons.sh after changing it.
+       AppIcon-small.svg is the same picture with fewer, heavier shapes, for 24 px and under. -->
+  <defs>
+    <linearGradient id="space" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0a0a2a"/>
+      <stop offset="1" stop-color="#1a1046"/>
+    </linearGradient>
+    <linearGradient id="hull" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e8f0ff"/>
+      <stop offset="1" stop-color="#7a9acc"/>
+    </linearGradient>
+    <clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="52"/></clipPath>
+  </defs>
+  <g clip-path="url(#tile)">
+    <rect x="8" y="8" width="240" height="240" fill="url(#space)"/>
+    <g fill="#ffffff">
+      <circle cx="60" cy="88" r="2"/><circle cx="200" cy="80" r="2.5"/><circle cx="150" cy="96" r="2"/>
+      <circle cx="40" cy="160" r="2"/><circle cx="226" cy="156" r="2"/>
+    </g>
+    <!-- the cavern: a jagged ceiling and floor -->
+    <path d="M0 0 H256 V60 L232 70 L214 56 L190 74 L168 58 L146 66 L122 50 L100 68 L78 54 L56 70 L34 58 L0 66 Z" fill="#5a3a8a"/>
+    <path d="M0 0 H256 V44 L232 54 L214 40 L190 58 L168 42 L146 50 L122 34 L100 52 L78 38 L56 54 L34 42 L0 50 Z" fill="#3a2466"/>
+    <!-- a volcano on the floor, glowing -->
+    <path d="M0 256 V206 L30 196 L52 204 L78 192 L112 198 L150 150 L170 150 L204 196 L230 190 L256 198 V256 Z" fill="#5a3a8a"/>
+    <path d="M148 154 L160 140 L172 154 Z" fill="#ff7a2a"/>
+    <circle cx="150" cy="126" r="6" fill="#ff9a3a"/><circle cx="174" cy="118" r="5" fill="#ffc84a"/>
+    <path d="M0 256 V226 L40 218 L90 228 L140 214 L190 226 L256 216 V256 Z" fill="#3a2466"/>
+    <!-- the laser -->
+    <rect x="104" y="117" width="104" height="10" rx="5" fill="#4af0ff"/>
+    <rect x="104" y="120" width="104" height="4" rx="2" fill="#e8ffff"/>
+    <!-- the pod ship: round nose, bubble canopy, one tail fin, exhaust flame -->
+    <path d="M22 122 L36 112 L36 132 Z" fill="#ffb02a"/>
+    <path d="M44 104 L34 88 L54 88 L66 104 Z" fill="#ff4a6a" stroke="#0a0a2a" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M36 108 H86 C104 108 112 116 112 122 C112 128 104 136 86 136 H36 Z" fill="url(#hull)" stroke="#0a0a2a" stroke-width="4" stroke-linejoin="round"/>
+    <ellipse cx="80" cy="117" rx="12" ry="7" fill="#2a6aff" stroke="#0a0a2a" stroke-width="3"/>
+    <rect x="44" y="124" width="30" height="5" rx="2.5" fill="#ff4a6a"/>
+    <!-- the power capsule -->
+    <rect x="200" y="106" width="36" height="32" rx="12" fill="#ff8a1a" stroke="#0a0a2a" stroke-width="4"/>
+    <rect x="208" y="112" width="20" height="7" rx="3.5" fill="#ffe08a"/>
+  </g>
+  <rect x="8.5" y="8.5" width="239" height="239" rx="51.5" fill="none" stroke="#6a4aaa" stroke-opacity="0.7" stroke-width="5"/>
+</svg>

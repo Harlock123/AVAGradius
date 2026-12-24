@@ -80,12 +80,22 @@ needed.
 | Linux | `AVAGradius-linux-x64.tar.gz`, `AVAGradius-linux-arm64.tar.gz`, `AVAGradius-linux-arm.tar.gz` |
 
 ```bash
-tar -xzf AVAGradius-linux-x64.tar.gz     # or linux-arm64, linux-arm, osx-arm64, osx-x64
+tar -xzf AVAGradius-linux-x64.tar.gz     # or linux-arm64, linux-arm
 ./AVAGradius
 ```
 
-On Windows, unzip and run `AVAGradius.exe`. On macOS, if Gatekeeper refuses to open it, run
-`xattr -d com.apple.quarantine AVAGradius` once. Run with `--no-audio` for silence.
+- **Windows**: unzip and run `AVAGradius.exe`.
+- **macOS**: untar and open `AVAGradius.app`. It isn't signed with an Apple developer ID, so the first time macOS
+  won't open it: choose **Done**, then open **System Settings › Privacy & Security**, scroll down to the note about
+  AVAGradius and click **Open Anyway**. If macOS says instead that the app "is damaged and can't be opened", clear the
+  download mark once in Terminal, in the folder the app is in, then open it:
+  ```bash
+  xattr -dr com.apple.quarantine AVAGradius.app
+  ```
+- **Linux**: untar and run `./AVAGradius`. To put it in the app launcher with its icon, run
+  `./AVAGradius install-desktop` once (`uninstall-desktop` takes it out; after moving the game, install again).
+
+Run with `--no-audio` for silence; `AVAGradius --version` prints the version and exits.
 
 **Sound** comes through OpenAL Soft, built in for every platform. In a virtual machine the game
 detects it and uses a larger audio buffer, so the sound doesn't break up.
